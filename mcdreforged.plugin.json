@@ -1,0 +1,12 @@
+﻿ {
+	"id": "mc_git_plugin",
+	"version": "1.0.0",
+	"name": "MCGit Plugin",
+	"description": "A Git command wrapper for MCDR",
+	"author": "Trae",
+	"entry": "main",
+	"link": "https://github.com/MCDReforged/ExamplePlugin",
+	"dependencies": {
+		"mcdreforged": ">=2.15.0"
+	}
+}
